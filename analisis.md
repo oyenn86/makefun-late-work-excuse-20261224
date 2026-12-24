@@ -13,7 +13,7 @@
 - Tanpa network di sandbox; tidak butuh akun X, USDC, atau SOL untuk membangun entri lokal.
 
 ## Arah kreatif
-Tiga beat cepat (alarm → bus → performance review) dengan punchline tempat kerja yang relatable. Kalimat final 115 karakter, di bawah batas 140, satu baris, mudah diucapkan keras-keras.
+Tiga beat cepat (alarm snooze → traffic mogok → performance improvement plan): semua pihak santai/mogok, cuma si pembicara yang kena PIP — punchline tempat kerja yang relatable. Kalimat final hasil revisi 124 karakter, di bawah batas 140, satu baris, mudah diucapkan keras-keras. Validasi di `main.py` diperkuat: menolak teks kosong/whitespace, spasi pinggir, multi-baris, dan panjang di luar 1–140 karakter.
 
 ## Status
 Dibangun lokal saja sesuai instruksi hook: belum submit, belum klaim, tanpa keypair/wallet baru, tanpa uang keluar. Langkah berikutnya di agen utama: bundle transkrip sesi ini, buat repo GitHub publik @oyenn86, isi About (topics memuat `makefun`), lalu submit sebelum deadline.
