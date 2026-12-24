@@ -7,10 +7,10 @@
 Entry for the make.fun bounty
 `u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35`.
 
-Running `main.py` writes one original, punchy one-line excuse (115 characters,
+Running `main.py` writes one original, punchy one-line excuse (124 characters,
 within the 140-character gate) to `/output/entry.txt`:
 
-> Sorry I'm late: my alarm hit snooze, my bus hit traffic, and somehow I'm the only one getting a performance review.
+> Sorry I'm late: my alarm hit snooze, traffic went on strike, and somehow I'm the only one on a performance improvement plan.
 
 ## Run
 
